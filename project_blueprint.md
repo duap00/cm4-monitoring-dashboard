@@ -73,6 +73,8 @@ Since these three components use completely different technology stacks, keeping
 * Resolved asset bundle references (`kebun_iotold` -> `kebun_water_quality`) and fixed SCSS compilation issues.
 * Created live OWL-based water quality telemetry dashboard with Chart.js integration.
 * Embedded inline OWL templates (`xml`) and `publicWidget` to render the interactive dashboard full-width on the public `/solution` website route.
+* Migrated the working website dashboard, public route, and active Odoo action into `kebun_iot`.
+* Removed legacy `kebun_water_quality` and `water_quality_monitor` addons after migration.
 * Pushed verified codebase to GitHub for deployment on OCI (`https://kebundata.my/solution`).
 
 ### Phase 2: AI Marketing & Automation integration
